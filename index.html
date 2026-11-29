@@ -16,7 +16,7 @@
   <header class="top">
     <a href="#" class="brand">Gabrielle Simone</a>
     <nav aria-label="Seções">
-      <a href="#bug" data-pt="Bug" data-en="Bug">Bug</a>
+      <a href="#bug" data-pt="Estudo de caso" data-en="Case study">Estudo de caso</a>
       <a href="#experiencia" data-pt="Experiência" data-en="Experience">Experiência</a>
       <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
       <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
@@ -32,11 +32,11 @@
     <section class="intro">
       <div class="intro-text">
         <h1>Gabrielle Simone</h1>
-        <p class="lead" data-pt="Analista de QA júnior em São Paulo. Eu testo aplicações web, escrevo casos de teste e bug reports que um dev consegue usar e estou aprendendo automação com Cypress." data-en="Junior QA analyst in São Paulo. I test web apps, write test cases and bug reports a developer can actually use, and I'm learning test automation with Cypress.">Analista de QA júnior em São Paulo. Eu testo aplicações web, escrevo casos de teste e bug reports que um dev consegue usar e estou aprendendo automação com Cypress.</p>
-        <p data-pt="Procuro vaga de QA júnior ou estágio, remota ou híbrida em São Paulo." data-en="I'm looking for a junior QA role or internship, remote or hybrid in São Paulo.">Procuro vaga de QA júnior ou estágio, remota ou híbrida em São Paulo.</p>
+        <p class="lead" data-pt="Analista de QA júnior, baseada em São Paulo. Atuo com testes manuais em aplicações web, escrita de casos de teste e documentação de bugs, e estou desenvolvendo automação de testes com Cypress." data-en="Junior QA analyst based in São Paulo. I work on manual testing of web applications, test case design and bug documentation, and I'm currently building my test automation skills with Cypress.">Analista de QA júnior, baseada em São Paulo. Atuo com testes manuais em aplicações web, escrita de casos de teste e documentação de bugs, e estou desenvolvendo automação de testes com Cypress.</p>
+        <p data-pt="Disponível para posições de QA júnior ou estágio, em formato remoto ou híbrido em São Paulo." data-en="Open to junior QA roles or internships, remote or hybrid in São Paulo.">Disponível para posições de QA júnior ou estágio, em formato remoto ou híbrido em São Paulo.</p>
         <div class="actions">
           <a href="Gabrielle_Cunha_QA_CV_PT.pdf" id="cv-link" class="btn" target="_blank" rel="noopener" data-pt="Baixar currículo (PDF)" data-en="Download CV (PDF)">Baixar currículo (PDF)</a>
-          <a href="#contato" class="btn btn-quiet" data-pt="Falar comigo" data-en="Get in touch">Falar comigo</a>
+          <a href="#contato" class="btn btn-quiet" data-pt="Entrar em contato" data-en="Contact me">Entrar em contato</a>
         </div>
       </div>
       <img class="photo" src="img/foto.jpg" width="280" height="350" alt="Foto de Gabrielle Simone">
@@ -45,8 +45,8 @@
     <!-- Caso: BUG001 -->
     <section id="bug" class="case">
       <div class="case-head">
-        <h2 data-pt="O bug que eu achei no meu próprio app" data-en="The bug I found in my own app">O bug que eu achei no meu próprio app</h2>
-        <p data-pt="Fiz um buscador de filmes com a API do TMDB e depois testei como se fosse de outra pessoa: escrevi os casos de teste antes de rodar qualquer coisa. O filtro por gênero falhou." data-en="I built a movie search app with the TMDB API and then tested it as if it belonged to someone else, writing the test cases before running anything. The genre filter failed.">Fiz um buscador de filmes com a API do TMDB e depois testei como se fosse de outra pessoa: escrevi os casos de teste antes de rodar qualquer coisa. O filtro por gênero falhou.</p>
+        <h2 data-pt="Estudo de caso: falha no filtro por gênero" data-en="Case study: genre filter failure">Estudo de caso: falha no filtro por gênero</h2>
+        <p data-pt="Desenvolvi um buscador de filmes integrado à API do TMDB e conduzi os testes com a mesma abordagem que usaria em um produto de terceiros: os casos de teste foram escritos antes da execução. Dois cenários do filtro por gênero falharam." data-en="I built a movie search app using the TMDB API and tested it the same way I would test a third-party product, writing the test cases before execution. Two genre filter scenarios failed.">Desenvolvi um buscador de filmes integrado à API do TMDB e conduzi os testes com a mesma abordagem que usaria em um produto de terceiros: os casos de teste foram escritos antes da execução. Dois cenários do filtro por gênero falharam.</p>
       </div>
 
       <div class="report">
@@ -82,54 +82,54 @@
             <tr>
               <td><span class="id">CT002.4</span> <span data-pt="Buscar &quot;Batman&quot; e filtrar por Ação" data-en="Search &quot;Batman&quot;, then filter by Action">Buscar "Batman" e filtrar por Ação</span></td>
               <td data-pt="Só filmes de ação do Batman" data-en="Only Batman action movies">Só filmes de ação do Batman</td>
-              <td><span class="st warn" data-pt="Perdeu a busca" data-en="Search was lost">Perdeu a busca</span></td>
+              <td><span class="st warn" data-pt="Inesperado" data-en="Unexpected">Inesperado</span></td>
             </tr>
           </tbody>
         </table>
 
         <div class="cause">
-          <h3 data-pt="Causa, depois de ler o código" data-en="Root cause, after reading the code">Causa, depois de ler o código</h3>
+          <h3 data-pt="Causa raiz, identificada no código" data-en="Root cause, found in the code">Causa raiz, identificada no código</h3>
           <pre><code>/movie/popular?api_key=…&amp;language=pt-BR<mark>&amp;with_genres=28</mark></code></pre>
-          <p data-pt="O endpoint /movie/popular ignora o parâmetro with_genres, então a API devolve sempre a mesma lista. O certo é usar /discover/movie. E o clique no gênero recarrega os populares sem olhar o que estava pesquisado, por isso a busca some." data-en="The /movie/popular endpoint ignores the with_genres parameter, so the API always returns the same list. The fix is to use /discover/movie. Clicking a genre also reloads the popular list without looking at the current search, which is why the search disappears.">O endpoint /movie/popular ignora o parâmetro with_genres, então a API devolve sempre a mesma lista. O certo é usar /discover/movie. E o clique no gênero recarrega os populares sem olhar o que estava pesquisado, por isso a busca some.</p>
+          <p data-pt="O endpoint /movie/popular não aceita o parâmetro with_genres, por isso a API retorna sempre a mesma lista. A correção é utilizar o endpoint /discover/movie. Além disso, a seleção de gênero recarrega a lista de populares sem considerar o termo pesquisado, o que descarta a busca do usuário." data-en="The /movie/popular endpoint does not accept the with_genres parameter, so the API always returns the same list. The fix is to use the /discover/movie endpoint. In addition, selecting a genre reloads the popular list without taking the search term into account, which discards the user's search.">O endpoint /movie/popular não aceita o parâmetro with_genres, por isso a API retorna sempre a mesma lista. A correção é utilizar o endpoint /discover/movie. Além disso, a seleção de gênero recarrega a lista de populares sem considerar o termo pesquisado, o que descarta a busca do usuário.</p>
         </div>
       </div>
 
       <p class="case-links">
-        <a href="https://github.com/gabriellesca/qa-buscador-filmes" target="_blank" rel="noopener" data-pt="Ver os 17 cenários e o bug report completo no GitHub" data-en="See all 17 scenarios and the full bug report on GitHub">Ver os 17 cenários e o bug report completo no GitHub</a>
-        <a href="https://gabriellesca.github.io/buscador-filmes" target="_blank" rel="noopener" data-pt="Abrir o app" data-en="Open the app">Abrir o app</a>
+        <a href="https://github.com/gabriellesca/qa-buscador-filmes" target="_blank" rel="noopener" data-pt="Ver os 17 cenários de teste e o bug report completo" data-en="See all 17 test scenarios and the full bug report">Ver os 17 cenários de teste e o bug report completo</a>
+        <a href="https://gabriellesca.github.io/buscador-filmes" target="_blank" rel="noopener" data-pt="Acessar a aplicação" data-en="Open the application">Acessar a aplicação</a>
       </p>
     </section>
 
     <section id="experiencia" class="block">
       <h2 data-pt="Experiência" data-en="Experience">Experiência</h2>
-      <p class="block-intro" data-pt="Hoje trabalho avaliando respostas de IA e resultados de busca. É trabalho de qualidade: diretrizes longas, muitos casos de borda e uma justificativa escrita para cada decisão." data-en="Right now I evaluate AI answers and search results. It's quality work: long guidelines, lots of edge cases and a written justification for every decision.">Hoje trabalho avaliando respostas de IA e resultados de busca. É trabalho de qualidade: diretrizes longas, muitos casos de borda e uma justificativa escrita para cada decisão.</p>
+      <p class="block-intro" data-pt="Atualmente atuo na avaliação de qualidade de respostas de IA e resultados de busca, seguindo diretrizes detalhadas, analisando casos de borda e registrando a justificativa de cada decisão." data-en="I currently evaluate the quality of AI responses and search results, following detailed guidelines, analyzing edge cases and documenting the reasoning behind each decision.">Atualmente atuo na avaliação de qualidade de respostas de IA e resultados de busca, seguindo diretrizes detalhadas, analisando casos de borda e registrando a justificativa de cada decisão.</p>
       <ol class="timeline">
         <li>
-          <span class="when" data-pt="nov 2026 – hoje" data-en="Nov 2026 – now">nov 2026 – hoje</span>
+          <span class="when" data-pt="nov 2026 – atual" data-en="Nov 2026 – present">nov 2026 – atual</span>
           <div>
             <h3><span data-pt="Avaliadora de respostas de IA" data-en="AI response evaluator">Avaliadora de respostas de IA</span>, Welo Data</h3>
-            <p data-pt="Dou nota de 1 a 7 e registro cada problema com o trecho, a explicação e a correção. É bem parecido com abrir um bug." data-en="I score answers from 1 to 7 and log each issue with the excerpt, an explanation and a fix. It's a lot like filing a bug.">Dou nota de 1 a 7 e registro cada problema com o trecho, a explicação e a correção. É bem parecido com abrir um bug.</p>
+            <p data-pt="Avalio respostas em escala de 1 a 7 e registro cada problema com o trecho afetado, a descrição e a correção proposta, em formato semelhante ao de um bug report." data-en="I rate responses on a 1 to 7 scale and log each issue with the affected excerpt, a description and a proposed fix, in a format similar to a bug report.">Avalio respostas em escala de 1 a 7 e registro cada problema com o trecho afetado, a descrição e a correção proposta, em formato semelhante ao de um bug report.</p>
           </div>
         </li>
         <li>
           <span class="when" data-pt="set 2026" data-en="Sep 2026">set 2026</span>
           <div>
             <h3><span data-pt="Especialista de controle de qualidade" data-en="Quality control specialist">Especialista de controle de qualidade</span>, Welo Data</h3>
-            <p data-pt="Revisei o trabalho de outros avaliadores, dei a resposta final de cada tarefa e escrevi feedback individual. O cliente elogiou a qualidade do time no fim do projeto." data-en="I reviewed other raters' work, gave the final answer on each task and wrote individual feedback. The client praised the team's quality when the project closed.">Revisei o trabalho de outros avaliadores, dei a resposta final de cada tarefa e escrevi feedback individual. O cliente elogiou a qualidade do time no fim do projeto.</p>
+            <p data-pt="Revisei o trabalho de outros avaliadores, defini a resposta final de cada tarefa e enviei feedback individual. O cliente destacou a qualidade da equipe no encerramento do projeto." data-en="I reviewed other raters' work, set the final answer for each task and gave individual feedback. The client highlighted the team's quality at project close.">Revisei o trabalho de outros avaliadores, defini a resposta final de cada tarefa e enviei feedback individual. O cliente destacou a qualidade da equipe no encerramento do projeto.</p>
           </div>
         </li>
         <li>
-          <span class="when" data-pt="abr 2026 – hoje" data-en="Apr 2026 – now">abr 2026 – hoje</span>
+          <span class="when" data-pt="abr 2026 – atual" data-en="Apr 2026 – present">abr 2026 – atual</span>
           <div>
             <h3><span data-pt="Avaliadora de qualidade de IA" data-en="AI quality rater">Avaliadora de qualidade de IA</span>, TELUS Digital</h3>
-            <p data-pt="Avalio páginas da web e respostas de IA com as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, comentando tudo em inglês." data-en="I rate web pages and AI answers using the Page Quality, Needs Met, Factuality and Helpfulness guidelines, with every comment in English.">Avalio páginas da web e respostas de IA com as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, comentando tudo em inglês.</p>
+            <p data-pt="Avalio páginas web e respostas de IA conforme as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, com justificativas redigidas em inglês." data-en="I rate web pages and AI responses against the Page Quality, Needs Met, Factuality and Helpfulness guidelines, writing all justifications in English.">Avalio páginas web e respostas de IA conforme as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, com justificativas redigidas em inglês.</p>
           </div>
         </li>
         <li>
-          <span class="when" data-pt="2025 – hoje" data-en="2025 – now">2025 – hoje</span>
+          <span class="when" data-pt="2025 – atual" data-en="2025 – present">2025 – atual</span>
           <div>
             <h3><span data-pt="Revisora de transcrição" data-en="Transcript reviewer">Revisora de transcrição</span>, Appen</h3>
-            <p data-pt="Confiro transcrições em português: precisão, quem está falando, sentimento e dados pessoais." data-en="I check Portuguese transcripts for accuracy, who is speaking, sentiment and personal data.">Confiro transcrições em português: precisão, quem está falando, sentimento e dados pessoais.</p>
+            <p data-pt="Reviso transcrições em português quanto à precisão, identificação de falantes, sentimento e marcação de dados pessoais (PII)." data-en="I review Portuguese transcripts for accuracy, speaker identification, sentiment and personal data (PII) tagging.">Reviso transcrições em português quanto à precisão, identificação de falantes, sentimento e marcação de dados pessoais (PII).</p>
           </div>
         </li>
       </ol>
@@ -140,41 +140,41 @@
       <ul class="projects">
         <li>
           <h3>Loja Fake</h3>
-          <p data-pt="Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado fica em dois contextos e sobrevive quando a página recarrega." data-en="Online store in React with search, category filter, cart and login. State lives in two contexts and survives a page reload.">Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado fica em dois contextos e sobrevive quando a página recarrega.</p>
+          <p data-pt="Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado é gerenciado com Context API e mantido no localStorage entre sessões." data-en="Online store in React with search, category filter, cart and login. State is managed with Context API and kept in localStorage across sessions.">Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado é gerenciado com Context API e mantido no localStorage entre sessões.</p>
           <p class="meta">React, Vite, Context API</p>
-          <p class="links"><a href="https://gabriellesca.github.io/loja-fake/" target="_blank" rel="noopener" data-pt="Abrir" data-en="Open">Abrir</a> <a href="https://github.com/gabriellesca/loja-fake" target="_blank" rel="noopener" data-pt="Código" data-en="Code">Código</a></p>
+          <p class="links"><a href="https://gabriellesca.github.io/loja-fake/" target="_blank" rel="noopener" data-pt="Acessar" data-en="Open">Acessar</a> <a href="https://github.com/gabriellesca/loja-fake" target="_blank" rel="noopener" data-pt="Código" data-en="Code">Código</a></p>
         </li>
         <li>
           <h3 data-pt="Desafio b2bflow" data-en="b2bflow challenge">Desafio b2bflow</h3>
-          <p data-pt="Desafio técnico: um script lê contatos no Supabase e manda mensagem de WhatsApp pela Z-API. Se um envio falha, os outros continuam." data-en="Take-home challenge: a script reads contacts from Supabase and sends WhatsApp messages through Z-API. If one send fails, the rest keep going.">Desafio técnico: um script lê contatos no Supabase e manda mensagem de WhatsApp pela Z-API. Se um envio falha, os outros continuam.</p>
+          <p data-pt="Desafio técnico: script que consulta contatos no Supabase e envia mensagens de WhatsApp pela Z-API, com tratamento de erro individual para cada envio." data-en="Technical challenge: a script that fetches contacts from Supabase and sends WhatsApp messages through Z-API, with error handling for each message.">Desafio técnico: script que consulta contatos no Supabase e envia mensagens de WhatsApp pela Z-API, com tratamento de erro individual para cada envio.</p>
           <p class="meta">Python, Supabase, Z-API</p>
           <p class="links"><a href="https://github.com/gabriellesca/b2bflow-challenge" target="_blank" rel="noopener" data-pt="Código" data-en="Code">Código</a></p>
         </li>
         <li>
           <h3 data-pt="Banco de dados de uma loja" data-en="Store database">Banco de dados de uma loja</h3>
-          <p data-pt="Modelagem em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos." data-en="MySQL model with an ER diagram, foreign keys and two views: overdue bills and an order summary.">Modelagem em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos.</p>
+          <p data-pt="Modelagem relacional em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos." data-en="Relational model in MySQL with an ER diagram, foreign keys and two views: overdue bills and an order summary.">Modelagem relacional em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos.</p>
           <p class="meta">MySQL, SQL</p>
           <p class="links"><a href="https://github.com/gabriellesca/loja-database" target="_blank" rel="noopener" data-pt="Código" data-en="Code">Código</a></p>
         </li>
         <li>
           <h3 data-pt="Sistema bancário em UML" data-en="Banking system in UML">Sistema bancário em UML</h3>
-          <p data-pt="Análise de requisitos e casos de uso com as regras de negócio, por exemplo: a conta só pode ser encerrada com saldo zerado." data-en="Requirements analysis and use cases with the business rules, for example: an account can only be closed with a zero balance.">Análise de requisitos e casos de uso com as regras de negócio, por exemplo: a conta só pode ser encerrada com saldo zerado.</p>
+          <p data-pt="Análise de requisitos e diagrama de casos de uso com as regras de negócio do sistema, como o encerramento de conta apenas com saldo zerado." data-en="Requirements analysis and a use case diagram covering the system's business rules, such as closing an account only with a zero balance.">Análise de requisitos e diagrama de casos de uso com as regras de negócio do sistema, como o encerramento de conta apenas com saldo zerado.</p>
           <p class="meta">UML, Visual Paradigm</p>
           <p class="links"><a href="https://github.com/gabriellesca/banking-system-uml" target="_blank" rel="noopener" data-pt="Ver diagrama" data-en="See diagram">Ver diagrama</a></p>
         </li>
       </ul>
-      <p class="more"><a href="https://github.com/gabriellesca?tab=repositories" target="_blank" rel="noopener" data-pt="Todos os projetos no GitHub" data-en="All projects on GitHub">Todos os projetos no GitHub</a></p>
+      <p class="more"><a href="https://github.com/gabriellesca?tab=repositories" target="_blank" rel="noopener" data-pt="Ver todos os projetos no GitHub" data-en="See all projects on GitHub">Ver todos os projetos no GitHub</a></p>
     </section>
 
     <section class="block facts">
       <div>
-        <h2 data-pt="Ferramentas" data-en="Tools">Ferramentas</h2>
+        <h2 data-pt="Competências" data-en="Skills">Competências</h2>
         <dl>
           <dt data-pt="Testes" data-en="Testing">Testes</dt>
-          <dd data-pt="manuais, exploratórios, regressão, casos de teste, bug reports, API com Postman, Cypress (aprendendo)" data-en="manual, exploratory, regression, test cases, bug reports, API with Postman, Cypress (learning)">manuais, exploratórios, regressão, casos de teste, bug reports, API com Postman, Cypress (aprendendo)</dd>
+          <dd data-pt="testes manuais, exploratórios e de regressão, casos de teste, bug reports, testes de API com Postman, Cypress (em desenvolvimento)" data-en="manual, exploratory and regression testing, test cases, bug reports, API testing with Postman, Cypress (in progress)">testes manuais, exploratórios e de regressão, casos de teste, bug reports, testes de API com Postman, Cypress (em desenvolvimento)</dd>
           <dt data-pt="Código" data-en="Code">Código</dt>
           <dd>JavaScript, React, HTML, CSS, Python, SQL</dd>
-          <dt data-pt="No dia a dia" data-en="Day to day">No dia a dia</dt>
+          <dt data-pt="Ferramentas" data-en="Tools">Ferramentas</dt>
           <dd>Git, GitHub, Jira, Linux, Excel, Google Sheets</dd>
         </dl>
       </div>
@@ -182,7 +182,7 @@
         <h2 data-pt="Formação" data-en="Education">Formação</h2>
         <dl>
           <dt data-pt="Pós em Engenharia de Software, Qualidade e Testes" data-en="Postgrad in Software Engineering, Quality and Testing">Pós em Engenharia de Software, Qualidade e Testes</dt>
-          <dd data-pt="Anhanguera, termina em dezembro de 2026" data-en="Anhanguera, ends December 2026">Anhanguera, termina em dezembro de 2026</dd>
+          <dd data-pt="Anhanguera, conclusão prevista para dezembro de 2026" data-en="Anhanguera, expected December 2026">Anhanguera, conclusão prevista para dezembro de 2026</dd>
           <dt data-pt="Tecnólogo em Análise e Desenvolvimento de Sistemas" data-en="Technologist degree in Systems Analysis and Development">Tecnólogo em Análise e Desenvolvimento de Sistemas</dt>
           <dd data-pt="Anhanguera, 2025" data-en="Anhanguera, 2025">Anhanguera, 2025</dd>
           <dt data-pt="Idiomas" data-en="Languages">Idiomas</dt>
@@ -194,7 +194,7 @@
     <section id="contato" class="block contact">
       <div>
         <h2 data-pt="Contato" data-en="Contact">Contato</h2>
-        <p data-pt="Se você tem uma vaga de QA ou quer conversar, me escreve. Respondo pelo e-mail." data-en="If you have a QA opening or just want to talk, write to me. I'll reply by email.">Se você tem uma vaga de QA ou quer conversar, me escreve. Respondo pelo e-mail.</p>
+        <p data-pt="Para oportunidades em QA ou outros assuntos profissionais, envie uma mensagem pelo formulário ou entre em contato por e-mail." data-en="For QA opportunities or other professional inquiries, send a message through the form or reach me by email.">Para oportunidades em QA ou outros assuntos profissionais, envie uma mensagem pelo formulário ou entre em contato por e-mail.</p>
         <ul class="contact-list">
           <li><a href="mailto:gabysimonegaby@gmail.com">gabysimonegaby@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/gabriellesca/" target="_blank" rel="noopener">LinkedIn</a></li>
