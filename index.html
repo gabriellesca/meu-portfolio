@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gabrielle Simone — Portfólio</title>
+  <title>Gabrielle Simone · QA</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -21,6 +21,7 @@
     <a href="#hero" class="nav-logo">gabrielle<span>.</span></a>
     <ul class="nav-links">
       <li><a href="#sobre"    data-pt="sobre"    data-en="about">sobre</a></li>
+      <li><a href="#experiencia" data-pt="experiência" data-en="experience">experiência</a></li>
       <li><a href="#skills"   data-pt="skills"   data-en="skills">skills</a></li>
       <li><a href="#projetos" data-pt="projetos" data-en="projects">projetos</a></li>
       <li><a href="#contato"  data-pt="contato"  data-en="contact">contato</a></li>
@@ -37,14 +38,10 @@
       <div class="hero-eyebrow" data-pt="disponível para oportunidades" data-en="open to opportunities">disponível para oportunidades</div>
       <h1 class="hero-name">Gabrielle<br><em>Simone</em></h1>
       <p class="hero-role"><span id="typing"></span><span class="typing-cursor"></span></p>
-      <p class="hero-bio"
-         data-pt="Desenvolvedora front-end apaixonada por interfaces bonitas e código de qualidade. Formada em ADS, pós-graduanda em Engenharia de Software com ênfase em Qualidade e Testes. Construindo experiências web que fazem sentido para as pessoas. 🌸"
-         data-en="Front-end developer passionate about beautiful interfaces and quality code. Degree in Systems Analysis, postgrad in Software Engineering focused on Quality &amp; Testing. Building web experiences that make sense for people. 🌸">
-        Desenvolvedora front-end apaixonada por interfaces bonitas e código de qualidade. Formada em ADS, pós-graduanda em Engenharia de Software com ênfase em Qualidade e Testes. Construindo experiências web que fazem sentido para as pessoas. 🌸
-      </p>
+      <p class="hero-bio" data-pt="Analista de QA júnior. Escrevo casos de teste e bug reports para aplicações web e estou aprendendo automação com Cypress. Formada em ADS e terminando a pós em Engenharia de Software com ênfase em Qualidade e Testes." data-en="Junior QA Analyst. I write test cases and bug reports for web apps and I&#x27;m learning test automation with Cypress. Degree in Systems Analysis and Development, finishing a postgrad in Software Engineering focused on Quality and Testing.">Analista de QA júnior. Escrevo casos de teste e bug reports para aplicações web e estou aprendendo automação com Cypress. Formada em ADS e terminando a pós em Engenharia de Software com ênfase em Qualidade e Testes.</p>
       <div class="hero-ctas">
         <a href="#projetos" class="btn-primary" data-pt="Ver projetos ↓" data-en="View projects ↓">Ver projetos ↓</a>
-        <a href="#contato"  class="btn-outline"  data-pt="Entrar em contato" data-en="Get in touch">Entrar em contato</a>
+        <a href="Gabrielle_Cunha_QA_CV_PT.pdf" id="cv-link" class="btn-outline" target="_blank" data-pt="Baixar currículo" data-en="Download CV">Baixar currículo</a>
       </div>
     </div>
 
@@ -62,48 +59,67 @@
     <h2 class="section-title" data-pt="Quem sou &lt;em&gt;eu&lt;/em&gt;" data-en="Who &lt;em&gt;I am&lt;/em&gt;">Quem sou <em>eu</em></h2>
     <div class="about-grid reveal">
       <div class="about-text">
-        <p data-pt="Sou a Gabrielle Simone, desenvolvedora front-end com foco em qualidade de software. Tenho formação em Análise e Desenvolvimento de Sistemas e estou cursando pós-graduação em Engenharia de Software com ênfase em Qualidade e Testes."
-           data-en="I'm Gabrielle Simone, a front-end developer focused on software quality. I hold a degree in Systems Analysis and Development and I'm pursuing a postgraduate degree in Software Engineering with emphasis on Quality and Testing.">
-          Sou a Gabrielle Simone, desenvolvedora front-end com foco em qualidade de software. Tenho formação em Análise e Desenvolvimento de Sistemas e estou cursando pós-graduação em Engenharia de Software com ênfase em Qualidade e Testes.
-        </p>
-        <p data-pt="Minha jornada combina desenvolvimento web, programação orientada a objetos, modelagem de banco de dados e fundamentos de QA — sempre com atenção aos detalhes e orientação à qualidade."
-           data-en="My journey combines web development, object-oriented programming, database modeling and QA fundamentals — always with attention to detail and a quality-first mindset.">
-          Minha jornada combina desenvolvimento web, programação orientada a objetos, modelagem de banco de dados e fundamentos de QA — sempre com atenção aos detalhes e orientação à qualidade.
-        </p>
-        <p data-pt="Gosto de criar interfaces que são bonitas e funcionam bem. Acredito que bom código e boa experiência do usuário andam juntos. Buscando primeira oportunidade como dev júnior ou estágio. 🌷"
-           data-en="I love building interfaces that are beautiful and work great. I believe clean code and great user experience go hand in hand. Looking for my first opportunity as a junior dev or intern. 🌷">
-          Gosto de criar interfaces que são bonitas e funcionam bem. Acredito que bom código e boa experiência do usuário andam juntos. Buscando primeira oportunidade como dev júnior ou estágio. 🌷
-        </p>
+        <p data-pt="Sou a Gabrielle, analista de QA júnior em São Paulo. Tenho formação em Análise e Desenvolvimento de Sistemas e termino em dezembro de 2026 a pós-graduação em Engenharia de Software com ênfase em Qualidade e Testes." data-en="I&#x27;m Gabrielle, a junior QA analyst based in São Paulo. I have a degree in Systems Analysis and Development and I&#x27;ll finish my postgraduate specialization in Software Engineering, focused on Quality and Testing, in December 2026.">Sou a Gabrielle, analista de QA júnior em São Paulo. Tenho formação em Análise e Desenvolvimento de Sistemas e termino em dezembro de 2026 a pós-graduação em Engenharia de Software com ênfase em Qualidade e Testes.</p>
+        <p data-pt="Hoje trabalho como avaliadora de qualidade para empresas como TELUS Digital, Welo Data e Appen. Na prática é QA com outro nome: diretrizes longas, muitos casos de borda e uma justificativa escrita para cada decisão. Também já fui revisora de QC, conferindo o trabalho de outros avaliadores." data-en="Right now I work as a quality rater for companies like TELUS Digital, Welo Data and Appen. It&#x27;s QA under another name: long guidelines, lots of edge cases and a written justification for every decision. I&#x27;ve also worked as a QC reviewer, checking other raters&#x27; work.">Hoje trabalho como avaliadora de qualidade para empresas como TELUS Digital, Welo Data e Appen. Na prática é QA com outro nome: diretrizes longas, muitos casos de borda e uma justificativa escrita para cada decisão. Também já fui revisora de QC, conferindo o trabalho de outros avaliadores.</p>
+        <p data-pt="Procuro vaga de QA júnior ou estágio, remota ou híbrida em São Paulo." data-en="I&#x27;m looking for a junior QA role or internship, remote or hybrid in São Paulo.">Procuro vaga de QA júnior ou estágio, remota ou híbrida em São Paulo.</p>
       </div>
       <div class="about-facts">
         <div class="fact-card">
           <div class="fact-icon">🎓</div>
           <div class="fact-info">
             <strong data-pt="Análise e Desenvolvimento de Sistemas" data-en="Systems Analysis and Development">Análise e Desenvolvimento de Sistemas</strong>
-            <span data-pt="Tecnólogo · Concluído 2025" data-en="Associate Degree · Completed 2025">Tecnólogo · Concluído 2025</span>
+            <span data-pt="Tecnólogo · Concluído em 2025" data-en="Technologist degree · Completed 2025">Tecnólogo · Concluído em 2025</span>
           </div>
         </div>
         <div class="fact-card">
           <div class="fact-icon">📚</div>
           <div class="fact-info">
-            <strong data-pt="Pós-graduação em Eng. de Software" data-en="Postgrad in Software Engineering">Pós-graduação em Eng. de Software</strong>
-            <span data-pt="Ênfase em Qualidade e Testes · Em andamento" data-en="Focus on Quality &amp; Testing · In progress">Ênfase em Qualidade e Testes · Em andamento</span>
+            <strong data-pt="Pós em Engenharia de Software" data-en="Postgrad in Software Engineering">Pós em Engenharia de Software</strong>
+            <span data-pt="Qualidade e Testes · Conclusão em dez/2026" data-en="Quality and Testing · Ends Dec 2026">Qualidade e Testes · Conclusão em dez/2026</span>
           </div>
         </div>
         <div class="fact-card">
-          <div class="fact-icon">✨</div>
+          <div class="fact-icon">🔍</div>
           <div class="fact-info">
-            <strong data-pt="Em busca de: Estágio · Júnior" data-en="Looking for: Internship · Junior">Em busca de: Estágio · Júnior</strong>
-            <span data-pt="Front-End · QA · SP" data-en="Front-End · QA · São Paulo">Front-End · QA · SP</span>
+            <strong data-pt="Em busca de: QA Júnior · Estágio" data-en="Looking for: Junior QA · Internship">Em busca de: QA Júnior · Estágio</strong>
+            <span data-pt="Remoto ou híbrido em SP" data-en="Remote or hybrid in São Paulo">Remoto ou híbrido em SP</span>
           </div>
         </div>
         <div class="fact-card">
           <div class="fact-icon">🌐</div>
           <div class="fact-info">
-            <strong data-pt="Inglês B2" data-en="English B2">Inglês B2</strong>
-            <span data-pt="Leitura técnica e comunicação escrita" data-en="Technical reading and written communication">Leitura técnica e comunicação escrita</span>
+            <strong data-pt="Inglês C1" data-en="English C1">Inglês C1</strong>
+            <span data-pt="Avançado" data-en="Advanced">Avançado</span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section id="experiencia">
+    <div class="section-label" data-pt="experiência" data-en="experience">experiência</div>
+    <h2 class="section-title" data-pt="Onde eu &lt;em&gt;trabalho&lt;/em&gt;" data-en="Where I &lt;em&gt;work&lt;/em&gt;">Onde eu <em>trabalho</em></h2>
+    <div class="projects-grid reveal">
+      <div class="project-card">
+        <div class="project-name">TELUS Digital</div>
+        <div class="project-stack"><span class="ptag" data-pt="Avaliadora de qualidade de IA (pt-BR)" data-en="AI quality rater (pt-BR)">Avaliadora de qualidade de IA (pt-BR)</span><span class="ptag" data-pt="abr 2026 – atual" data-en="Apr 2026 – present">abr 2026 – atual</span></div>
+        <p class="project-desc" data-pt="Avalio páginas e respostas de IA com as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, sempre com comentário escrito em inglês." data-en="I rate web pages and AI answers using the Page Quality, Needs Met, Factuality and Helpfulness guidelines, always with a written comment in English.">Avalio páginas e respostas de IA com as diretrizes de Page Quality, Needs Met, Factuality e Helpfulness, sempre com comentário escrito em inglês.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-name">Welo Data</div>
+        <div class="project-stack"><span class="ptag" data-pt="Especialista de controle de qualidade" data-en="Quality control specialist">Especialista de controle de qualidade</span><span class="ptag" data-pt="set 2026" data-en="Sep 2026">set 2026</span></div>
+        <p class="project-desc" data-pt="Revisei o trabalho de outros avaliadores em tarefas de visão, dei a resposta final e escrevi feedback individual. O cliente elogiou a qualidade do time no fim do projeto." data-en="I reviewed other raters&#x27; work on vision tasks, gave the final answer and wrote individual feedback. The client praised the team&#x27;s quality at the end of the project.">Revisei o trabalho de outros avaliadores em tarefas de visão, dei a resposta final e escrevi feedback individual. O cliente elogiou a qualidade do time no fim do projeto.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-name">Welo Data</div>
+        <div class="project-stack"><span class="ptag" data-pt="Avaliadora de respostas de IA (pt-BR)" data-en="AI response evaluator (pt-BR)">Avaliadora de respostas de IA (pt-BR)</span><span class="ptag" data-pt="nov 2026 – atual" data-en="Nov 2026 – present">nov 2026 – atual</span></div>
+        <p class="project-desc" data-pt="Dou nota de 1 a 7 e registro cada problema com o trecho, a explicação e a correção, num formato bem parecido com um bug report." data-en="I score answers from 1 to 7 and log each issue with the excerpt, an explanation and a fix, in a format very close to a bug report.">Dou nota de 1 a 7 e registro cada problema com o trecho, a explicação e a correção, num formato bem parecido com um bug report.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-name">Appen</div>
+        <div class="project-stack"><span class="ptag" data-pt="Revisora de transcrição (ASR)" data-en="ASR transcript reviewer">Revisora de transcrição (ASR)</span><span class="ptag" data-pt="2025 – atual" data-en="2025 – present">2025 – atual</span></div>
+        <p class="project-desc" data-pt="Reviso transcrições em português conferindo precisão, falantes, sentimento e dados pessoais, seguindo diretrizes que mudam de versão com frequência." data-en="I review Portuguese transcripts for accuracy, speakers, sentiment and personal data, following guidelines that change version often.">Reviso transcrições em português conferindo precisão, falantes, sentimento e dados pessoais, seguindo diretrizes que mudam de versão com frequência.</p>
       </div>
     </div>
   </section>
@@ -114,6 +130,18 @@
       <div class="section-label" data-pt="habilidades" data-en="skills">habilidades</div>
       <h2 class="section-title" data-pt="Stack &lt;em&gt;técnica&lt;/em&gt;" data-en="Tech &lt;em&gt;stack&lt;/em&gt;">Stack <em>técnica</em></h2>
       <div class="skills-grid reveal">
+        <div class="skill-group">
+          <div class="skill-group-title">🔍 QA & <span data-pt="Testes" data-en="Testing">Testes</span></div>
+          <div class="skill-tags">
+            <span class="stag" data-pt="Testes manuais" data-en="Manual testing">Testes manuais</span>
+            <span class="stag" data-pt="Testes exploratórios" data-en="Exploratory testing">Testes exploratórios</span>
+            <span class="stag" data-pt="Regressão" data-en="Regression">Regressão</span>
+            <span class="stag" data-pt="Casos de teste" data-en="Test cases">Casos de teste</span>
+            <span class="stag" data-pt="Bug reports" data-en="Bug reports">Bug reports</span>
+            <span class="stag" data-pt="Testes de API (Postman)" data-en="API testing (Postman)">Testes de API (Postman)</span>
+            <span class="stag" data-pt="Cypress (aprendendo)" data-en="Cypress (learning)">Cypress (aprendendo)</span>
+          </div>
+        </div>
         <div class="skill-group">
           <div class="skill-group-title">🌐 Front-End</div>
           <div class="skill-tags">
@@ -130,20 +158,11 @@
             <span class="stag">MySQL</span><span class="stag">MongoDB</span>
           </div>
         </div>
-        <div class="skill-group">
-          <div class="skill-group-title">🔍 QA & <span data-pt="Testes" data-en="Testing">Testes</span></div>
-          <div class="skill-tags">
-            <span class="stag" data-pt="Testes Manuais"  data-en="Manual Testing">Testes Manuais</span>
-            <span class="stag" data-pt="Plano de Testes" data-en="Test Planning">Plano de Testes</span>
-            <span class="stag" data-pt="Casos de Teste"  data-en="Test Cases">Casos de Teste</span>
-            <span class="stag" data-pt="Bug Reports"     data-en="Bug Reports">Bug Reports</span>
-            <span class="stag">Cypress</span>
-            <span class="stag" data-pt="Fundamentos QA"  data-en="QA Fundamentals">Fundamentos QA</span>
-          </div>
-        </div>
+
         <div class="skill-group">
           <div class="skill-group-title">🛠️ <span data-pt="Ferramentas" data-en="Tools">Ferramentas</span></div>
           <div class="skill-tags">
+            <span class="stag">Jira</span><span class="stag">Postman</span>
             <span class="stag">Git</span><span class="stag">GitHub</span>
             <span class="stag">VS Code</span><span class="stag">Linux</span>
             <span class="stag">Scrum</span><span class="stag">UML</span>
@@ -160,103 +179,55 @@
     <div class="projects-grid reveal">
 
       <div class="project-card">
+        <div class="project-emoji">🐞</div>
+        <div class="project-name" data-pt="QA – Buscador de Filmes" data-en="QA – Movie Search App">QA – Buscador de Filmes</div>
+        <p class="project-desc" data-pt="17 cenários de teste em 4 documentos e um bug de severidade alta no filtro por gênero. Depois de reportar, fui ao código e achei a causa: o endpoint usado ignora o parâmetro de gênero." data-en="17 test scenarios in 4 documents and a high-severity bug in the genre filter. After reporting it I went to the code and found the cause: the endpoint in use ignores the genre parameter.">17 cenários de teste em 4 documentos e um bug de severidade alta no filtro por gênero. Depois de reportar, fui ao código e achei a causa: o endpoint usado ignora o parâmetro de gênero.</p>
+        <div class="project-stack"><span class="ptag" data-pt="Casos de teste" data-en="Test cases">Casos de teste</span><span class="ptag" data-pt="Bug report" data-en="Bug report">Bug report</span><span class="ptag" data-pt="Testes manuais" data-en="Manual testing">Testes manuais</span></div>
+        <div class="project-links"><a href="https://github.com/gabriellesca/qa-buscador-filmes" target="_blank" class="plink">GitHub ↗</a></div>
+      </div>
+
+      <div class="project-card">
         <div class="project-emoji">🎬</div>
         <div class="project-name" data-pt="Buscador de Filmes" data-en="Movie Search App">Buscador de Filmes</div>
-        <p class="project-desc"
-           data-pt="App web com TMDB API: filmes populares no carregamento, filtros por gênero, busca por nome, modal de detalhes e favoritos com localStorage."
-           data-en="Web app with TMDB API: popular movies on load, genre filters, name search, details modal and favorites with localStorage.">
-          App web com TMDB API: filmes populares no carregamento, filtros por gênero, busca por nome, modal de detalhes e favoritos com localStorage.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">TMDB API</span>
-        </div>
-        <div class="project-links">
-          <a href="https://gabriellesca.github.io/buscador-filmes" target="_blank" class="plink">Demo ↗</a>
-          <a href="https://github.com/gabriellesca/buscador-filmes" target="_blank" class="plink">GitHub ↗</a>
-        </div>
+        <p class="project-desc" data-pt="O app testado no projeto acima: busca por nome, filmes populares, modal de detalhes e favoritos salvos no navegador, usando a API do TMDB." data-en="The app tested in the project above: title search, popular movies, a details modal and favorites saved in the browser, using the TMDB API.">O app testado no projeto acima: busca por nome, filmes populares, modal de detalhes e favoritos salvos no navegador, usando a API do TMDB.</p>
+        <div class="project-stack"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">TMDB API</span></div>
+        <div class="project-links"><a href="https://gabriellesca.github.io/buscador-filmes" target="_blank" class="plink">Demo ↗</a><a href="https://github.com/gabriellesca/buscador-filmes" target="_blank" class="plink">GitHub ↗</a></div>
       </div>
 
       <div class="project-card">
-        <div class="project-emoji">🍔</div>
-        <div class="project-name">HamburgueriaZ</div>
-        <p class="project-desc"
-           data-pt="App Android completo de pedidos em Java: UI customizada, CheckBoxes, controle de quantidade, cálculo de total em tempo real e integração com e-mail via Intents."
-           data-en="Full Android ordering app in Java: custom UI, CheckBoxes, quantity control, real-time total calculation and email integration via Intents.">
-          App Android completo de pedidos em Java: UI customizada, CheckBoxes, controle de quantidade, cálculo de total em tempo real e integração com e-mail via Intents.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">Java</span><span class="ptag">Android Studio</span><span class="ptag">SDK API 23</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gabriellesca/hamburgueriaZ" target="_blank" class="plink">GitHub ↗</a>
-        </div>
+        <div class="project-emoji">🛍️</div>
+        <div class="project-name">Loja Fake</div>
+        <p class="project-desc" data-pt="Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado fica em dois contextos (usuário e carrinho) e sobrevive ao recarregar a página." data-en="Online store in React with search, category filter, cart and login. State lives in two contexts (user and cart) and survives a page reload.">Loja virtual em React com busca, filtro por categoria, carrinho e login. O estado fica em dois contextos (usuário e carrinho) e sobrevive ao recarregar a página.</p>
+        <div class="project-stack"><span class="ptag">React</span><span class="ptag">Vite</span><span class="ptag">Context API</span></div>
+        <div class="project-links"><a href="https://gabriellesca.github.io/loja-fake/" target="_blank" class="plink">Demo ↗</a><a href="https://github.com/gabriellesca/loja-fake" target="_blank" class="plink">GitHub ↗</a></div>
       </div>
 
       <div class="project-card">
-        <div class="project-emoji">🌟</div>
-        <div class="project-name" data-pt="Consulta de Signo Zodiacal" data-en="Zodiac Sign Lookup">Consulta de Signo Zodiacal</div>
-        <p class="project-desc"
-           data-pt="App web full-stack: formulário HTML captura data de nascimento, back-end PHP processa XML e retorna o signo com descrição. Layout responsivo com Bootstrap."
-           data-en="Full-stack web app: HTML form captures birth date, PHP back-end processes XML and returns the zodiac sign with description. Responsive layout with Bootstrap.">
-          App web full-stack: formulário HTML captura data de nascimento, back-end PHP processa XML e retorna o signo com descrição. Layout responsivo com Bootstrap.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">PHP</span><span class="ptag">HTML5</span><span class="ptag">XML</span><span class="ptag">Bootstrap</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gabriellesca/zodiac-sign-lookup" target="_blank" class="plink">GitHub ↗</a>
-        </div>
+        <div class="project-emoji">💬</div>
+        <div class="project-name" data-pt="Desafio b2bflow" data-en="b2bflow Challenge">Desafio b2bflow</div>
+        <p class="project-desc" data-pt="Desafio técnico em Python: lê contatos no Supabase e manda mensagem de WhatsApp pela Z-API, com tratamento de erro em cada envio." data-en="Python take-home challenge: reads contacts from Supabase and sends WhatsApp messages through Z-API, handling errors on each send.">Desafio técnico em Python: lê contatos no Supabase e manda mensagem de WhatsApp pela Z-API, com tratamento de erro em cada envio.</p>
+        <div class="project-stack"><span class="ptag">Python</span><span class="ptag">Supabase</span><span class="ptag">Z-API</span></div>
+        <div class="project-links"><a href="https://github.com/gabriellesca/b2bflow-challenge" target="_blank" class="plink">GitHub ↗</a></div>
       </div>
 
       <div class="project-card">
         <div class="project-emoji">🗄️</div>
         <div class="project-name" data-pt="Banco de Dados Loja" data-en="Store Database">Banco de Dados Loja</div>
-        <p class="project-desc"
-           data-pt="BD relacional multi-tabela com MySQL: DER, chaves primárias, tipo ENUM, restrições de integridade e VIEW SQL para listar contas não pagas."
-           data-en="Multi-table relational DB with MySQL: ERD, primary keys, ENUM type, integrity constraints and SQL VIEW to list unpaid accounts.">
-          BD relacional multi-tabela com MySQL: DER, chaves primárias, tipo ENUM, restrições de integridade e VIEW SQL para listar contas não pagas.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">MySQL</span><span class="ptag">DDL/DML/DQL</span><span class="ptag">Diagrama ER</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gabriellesca/loja-database" target="_blank" class="plink">GitHub ↗</a>
-        </div>
+        <p class="project-desc" data-pt="Banco relacional em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos." data-en="Relational MySQL database with an ER diagram, foreign keys and two views: overdue bills and an order summary.">Banco relacional em MySQL com diagrama ER, chaves estrangeiras e duas views: contas em atraso e resumo de pedidos.</p>
+        <div class="project-stack"><span class="ptag">MySQL</span><span class="ptag">SQL</span><span class="ptag" data-pt="Diagrama ER" data-en="ER diagram">Diagrama ER</span></div>
+        <div class="project-links"><a href="https://github.com/gabriellesca/loja-database" target="_blank" class="plink">GitHub ↗</a></div>
       </div>
 
       <div class="project-card">
         <div class="project-emoji">🏦</div>
-        <div class="project-name" data-pt="Sistema Bancário — UML" data-en="Banking System — UML">Sistema Bancário — UML</div>
-        <p class="project-desc"
-           data-pt="Modelagem completa: ciclo de vida de contas, operações de caixa eletrônico, registro de auditoria e diagramas de casos de uso com pré/pós-condições."
-           data-en="Full modeling: account lifecycle, ATM operations, audit logging and use case diagrams with pre/post-conditions.">
-          Modelagem completa: ciclo de vida de contas, operações de caixa eletrônico, registro de auditoria e diagramas de casos de uso com pré/pós-condições.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">UML</span><span class="ptag">Análise de Sistemas</span><span class="ptag">Visual Paradigm</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gabriellesca/banking-system-uml" target="_blank" class="plink">GitHub ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-emoji">🔢</div>
-        <div class="project-name" data-pt="Calculadora de IMC" data-en="BMI Calculator">Calculadora de IMC</div>
-        <p class="project-desc"
-           data-pt="Script Python com aritmética de ponto flutuante e condicionais para classificar IMC em 6 categorias. Executado em ambiente Google Cloud Shell."
-           data-en="Python script with floating-point arithmetic and conditionals to classify BMI into 6 categories. Executed in Google Cloud Shell.">
-          Script Python com aritmética de ponto flutuante e condicionais para classificar IMC em 6 categorias. Executado em ambiente Google Cloud Shell.
-        </p>
-        <div class="project-stack">
-          <span class="ptag">Python</span><span class="ptag">Google Cloud Shell</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gabriellesca/imc-calculator" target="_blank" class="plink">GitHub ↗</a>
-        </div>
+        <div class="project-name" data-pt="Sistema Bancário – UML" data-en="Banking System – UML">Sistema Bancário – UML</div>
+        <p class="project-desc" data-pt="Análise de requisitos e diagrama de casos de uso com as regras de negócio do sistema, como só poder encerrar conta com saldo zerado." data-en="Requirements analysis and a use case diagram with the system&#x27;s business rules, like only closing an account with a zero balance.">Análise de requisitos e diagrama de casos de uso com as regras de negócio do sistema, como só poder encerrar conta com saldo zerado.</p>
+        <div class="project-stack"><span class="ptag">UML</span><span class="ptag" data-pt="Requisitos" data-en="Requirements">Requisitos</span><span class="ptag">Visual Paradigm</span></div>
+        <div class="project-links"><a href="https://github.com/gabriellesca/banking-system-uml" target="_blank" class="plink">GitHub ↗</a></div>
       </div>
 
     </div>
+    <p style="text-align:center;margin-top:2rem;"><a href="https://github.com/gabriellesca?tab=repositories" target="_blank" class="plink" data-pt="Ver todos os projetos no GitHub ↗" data-en="See all projects on GitHub ↗">Ver todos os projetos no GitHub ↗</a></p>
   </section>
 
   <!-- CONTATO -->
@@ -265,9 +236,9 @@
     <h2 class="section-title" data-pt="Vamos &lt;em&gt;conversar?&lt;/em&gt;" data-en="Let's &lt;em&gt;talk?&lt;/em&gt;">Vamos <em>conversar?</em></h2>
     <div class="contact-wrap reveal">
       <div class="contact-info">
-        <p data-pt="Estou em busca de oportunidades como desenvolvedora front-end júnior ou QA júnior/estágio. Se quiser bater um papo, me chama! 🌸"
-           data-en="I'm looking for opportunities as a junior front-end developer or junior QA/intern. Feel free to reach out! 🌸">
-          Estou em busca de oportunidades como desenvolvedora front-end júnior ou QA júnior/estágio. Se quiser bater um papo, me chama! 🌸
+        <p data-pt="Estou procurando vaga de QA júnior ou estágio. Se tiver uma oportunidade ou quiser conversar, me manda uma mensagem por aqui ou pelo LinkedIn."
+           data-en="I'm looking for a junior QA role or internship. If you have an opening or just want to talk, send me a message here or on LinkedIn.">
+          Estou procurando vaga de QA júnior ou estágio. Se tiver uma oportunidade ou quiser conversar, me manda uma mensagem por aqui ou pelo LinkedIn.
         </p>
         <div class="contact-links">
           <a href="mailto:gabysimonegaby@gmail.com" class="contact-link">

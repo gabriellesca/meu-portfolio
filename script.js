@@ -1,11 +1,6 @@
 /* ── Language Toggle ── */
 window._currentLang = 'pt';
-window._roles = [
-  'Dev Front-End 🌷',
-  'QA em formação ✨',
-  'Criadora de interfaces 🌸',
-  'Apaixonada por código ☁️'
-];
+window._roles = ['Analista de QA 🔍', 'Casos de teste e bug reports 🐞', 'Aprendendo Cypress ✨'];
 
 function setLang(lang) {
   document.querySelectorAll('[data-pt]').forEach(el => {
@@ -20,10 +15,13 @@ function setLang(lang) {
   });
 
   if (lang === 'en') {
-    window._roles = ['Front-End Developer 🌷','QA in training ✨','Interface creator 🌸','Code lover ☁️'];
+    window._roles = ['QA Analyst 🔍', 'Test cases and bug reports 🐞', 'Learning Cypress ✨'];
   } else {
-    window._roles = ['Dev Front-End 🌷','QA em formação ✨','Criadora de interfaces 🌸','Apaixonada por código ☁️'];
+    window._roles = ['Analista de QA 🔍', 'Casos de teste e bug reports 🐞', 'Aprendendo Cypress ✨'];
   }
+
+  const cv = document.getElementById('cv-link');
+  if (cv) cv.href = lang === 'en' ? 'Gabrielle_Cunha_QA_CV_EN.pdf' : 'Gabrielle_Cunha_QA_CV_PT.pdf';
 
   document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');

@@ -6,7 +6,7 @@ My personal website, written from scratch in HTML, CSS and JavaScript without fr
 
 ## Sections
 
-Hero, about me (education and languages), skills, projects and contact.
+Hero, about me, experience, skills, projects and contact. The CV can be downloaded in Portuguese or English, depending on the language selected on the site.
 
 ## Some details
 
